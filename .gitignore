@@ -1,0 +1,22 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Godot-specific ignores
+*.translation
+
+# Mono-specific ignores
+.mono/
+data_*/
+mono_crash.*.json
+
+# Test run outputs
+reports/
+*.tmp
+*.log
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+*~
+*.swp
